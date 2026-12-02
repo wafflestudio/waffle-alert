@@ -32,33 +32,33 @@ discord:
     oci-resource-alert: 1525123771420377200   # OCI Monitoring
     oci-cost-alert: 1525123822322188308       # OCI Cost
     # waffice
-    waffice-app-alert: 1545815162001424384
-    waffice-infra-alert: 1546753138663362610
-    waffice-dev-app-alert: 1547620983878455377
+    waffice-app-alert: 1572596274509643957
+    waffice-infra-alert: 1572596449894465556
+    waffice-dev-app-alert: 1572596623194853476
     # wacruit
-    wacruit-app-alert: 1545815197254688899
-    wacruit-infra-alert: 1546753479157227540
-    wacruit-dev-app-alert: 1547620943780778156
+    wacruit-app-alert: 1572596382542336171
+    wacruit-infra-alert: 1572596510275674232
+    wacruit-dev-app-alert: 1572596567888629952
     # snutt
-    snutt-app-alert: 1545815248664133723
-    snutt-infra-alert: 1546753835039457370
-    snutt-dev-app-alert: 1547621022004412466
+    snutt-app-alert: 1572596672410685532
+    snutt-infra-alert: 1572596709207445565
+    snutt-dev-app-alert: 1572596750085132329
     # siksha
-    siksha-app-alert: 1545815282054860861
-    siksha-infra-alert: 1546753931768758322
-    siksha-dev-app-alert: 1547621058058919966
+    siksha-app-alert: 1572596906519961651
+    siksha-infra-alert: 1572596949566103652
+    siksha-dev-app-alert: 1572596992239206410
     # allclear
-    allclear-app-alert: 1545815310320537640
-    allclear-infra-alert: 1546754731605627002
-    allclear-dev-app-alert: 1547621094763008000
+    allclear-app-alert: 1572597034450428014
+    allclear-infra-alert: 1572597073885397083
+    allclear-dev-app-alert: 1572597115203494018
     # hangsha
-    hangsha-app-alert: 1545815417153519716
-    hangsha-infra-alert: 1546754949550047252
-    hangsha-dev-app-alert: 1547621398548058144
+    hangsha-app-alert: 1572597309726793808
+    hangsha-infra-alert: 1572597351909032077
+    hangsha-dev-app-alert: 1572597388672237660
     # snuclear
-    snuclear-app-alert: 1546784401713660045
-    snuclear-infra-alert: 1546784422907482233
-    snuclear-dev-app-alert: 1547621129101774868
+    snuclear-app-alert: 1572597169356021830
+    snuclear-infra-alert: 1572597264935948349
+    snuclear-dev-app-alert: 1572597220669136967
 
 alert:
   team-mapping:
